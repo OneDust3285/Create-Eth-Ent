@@ -1923,6 +1923,10 @@ hash = "e839608ebc974e9e7819adc7bf29132ea86fc41b46af540fe0fa39b2007b2439"
 metafile = true
 
 [[files]]
+file = "packwiz-installer-bootstrap.jar"
+hash = "a8fbb24dc604278e97f4688e82d3d91a318b98efc08d5dbfcbcbcab6443d116c"
+
+[[files]]
 file = "resourcepacks/ccc.pw.toml"
 hash = "5c66b5723871d5028cc651b55a8655549ee254c9b73dd356cff30f709ed67868"
 metafile = true
@@ -1941,3 +1945,7 @@ metafile = true
 file = "resourcepacks/simple-grass-flowers.pw.toml"
 hash = "f197f49038a9b912ce3f34df84c8c22e405d8540d849b5a3db8ecf26562f348e"
 metafile = true
+
+[[files]]
+file = "update_pack.bat"
+hash = "690a72be5260d58066ef0b4933dff87c06ca089129fa013edcc507db8bd8bf8d"
