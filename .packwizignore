@@ -1,6 +1,5 @@
 update_pack.bat
 Update_Pack.bat
-packwiz-installer-bootstrap.jar
 .gitattributes
 .gitignore
 .packwizignore
