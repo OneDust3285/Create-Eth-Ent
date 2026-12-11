@@ -30,5 +30,6 @@ pause
 exit /b 1
 
 :run
-"%JAVA_EXE%" -jar packwiz-installer-bootstrap.jar https://githubusercontent.com
+"%JAVA_EXE%" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/OneDust3285/Create-Eth-Ent/refs/heads/main/pack.toml
+
 pause
