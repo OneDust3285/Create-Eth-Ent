@@ -1313,6 +1313,10 @@ hash = "db683b65dc15a03dd6de2d34d5dc6ad0e3490744ced513a8cc584784ee9d3d8b"
 metafile = true
 
 [[files]]
+file = "mods/create-frogport-reworked-1.0.1.jar"
+hash = "29a5410dee46d29e0a08be7027e936b81312ab5c6c5a7537053c766b12751d52"
+
+[[files]]
 file = "mods/create-numismatic-bounties.pw.toml"
 hash = "f99ce83ef8cd188921aad214895073397d6e20ff0d46bf77d4bfef9b1249b396"
 metafile = true
