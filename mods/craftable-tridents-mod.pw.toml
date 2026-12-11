@@ -1,0 +1,13 @@
+name = "Craftable Tridents Mod"
+filename = "craftable-tridents-mod-1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YNbenoaI/versions/Co12foHy/craftable-tridents-mod-1.0.jar"
+hash-format = "sha512"
+hash = "2ea9c2fb2ea4e83eccb905b1bb26ed5ea4d9fb55e2ab3c19baa61b3e71c1507a3e7d84809f07480b41f051b622dcdeddc22c484fdc018ad93a2240116192c99f"
+
+[update]
+[update.modrinth]
+mod-id = "YNbenoaI"
+version = "Co12foHy"

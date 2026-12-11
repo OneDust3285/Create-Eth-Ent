@@ -1,0 +1,13 @@
+name = "Create Ethanol Enterprise"
+author = "Nolan Coleman"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "448f97f59bd7428f36d0281209b576b8531a5620f0bb229ec8b3fff982a26301"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
